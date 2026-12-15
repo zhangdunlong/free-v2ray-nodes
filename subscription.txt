@@ -1,6 +1,10 @@
 https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt
 https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt
-https://raw.githubusercontent.com/mehrtat/vless-collector/main/vless.txt
 https://raw.githubusercontent.com/cheshi888/freesub-v2/main/output/v2ray.txt
 https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt
-https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261215.txt
+https://leidahub.top/v2ray.txt
+https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
+https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt
+https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
+https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt
